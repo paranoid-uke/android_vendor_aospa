@@ -20,7 +20,7 @@ TARGET_NO_TELEPHONY := true
 $(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 
 # Boot animation resolution.
-TARGET_BOOT_ANIMATION_RES := 1440
+TARGET_BOOT_ANIMATION_RES := 2160
 
 PRODUCT_NAME := aospa_uke
 PRODUCT_DEVICE := uke
