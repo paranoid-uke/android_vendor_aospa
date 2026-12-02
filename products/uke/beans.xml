@@ -16,5 +16,6 @@
 
   <!-- Platform HAL overrides -->
   <project path="hardware/qcom/display" name="paranoid-uke/android_hardware_qcom_display" remote="github" revision="calcite-8650" />
+  <project path="vendor/qcom/opensource/pal" name="paranoid-uke/android_vendor_qcom_opensource_arpal-lx" remote="github" revision="calcite-8650" />
   <remove-project name="AOSPA/android_vendor_qcom_opensource_audio-hal_st-hal-ar" />
 </manifest>
